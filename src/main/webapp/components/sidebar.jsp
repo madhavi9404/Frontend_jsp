@@ -26,6 +26,7 @@
                     <img src="<%= request.getContextPath() %>/images/User.png" height="18px" >
                     User Management
                     <img src="<%= request.getContextPath() %>/images/CaretDown.png" class="ms-auto">
+                   
                 </a>
 
                 <div class="collapse" id="userManagementMenu">
