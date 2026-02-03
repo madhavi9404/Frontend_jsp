@@ -18,16 +18,16 @@
                 <button
                     class="btn btn-secondary form-control  w-100 bg-white text-secondary d-flex border-0"
                     type="button" id="dropdownMenuButton2" data-bs-toggle="dropdown" aria-expanded="false">
-                    <img src="<%= request.getContextPath() %>/images/Leslie Alexander.png" width="44"  class="rounded-circle">
+                    <img src="/images/Leslie Alexander.png" width="44"  class="rounded-circle">
                     <div style="height: 44px; line-height: 1.2; padding-top: 3px;" class="text-start ms-2">
                         <span>Leslie Alexander</span><br>
                         <span>Super Admin</span>
                     </div>
-                    <img src="<%= request.getContextPath() %>/images/CaretDown.png" alt="" height="18px" class="mt-3 ms-2">
+                    <img src="/images/CaretDown.png" alt="" height="18px" class="mt-3 ms-2">
                 </button>
                 <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton2">
                     <li class="d-flex">
-                      <img src="<%= request.getContextPath() %>/images/User.png" class="icon">
+                      <img src="/images/User.png" class="icon">
                       <a class="dropdown-item" href="#">My Profile</a></li>
                     <li>
                     
