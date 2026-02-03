@@ -1,0 +1,76 @@
+h1, h2, h3 {
+  font-family: var(--font-primary);
+}
+
+.page_header {
+    display: flex;
+}
+
+.page_header_padding{
+	padding-left : 12px;
+}
+
+.user_details{
+	display:flex;
+	padding-left:10px;
+	padding-right:10px;
+	justify-content:space-between;
+}
+
+.card{
+	border-radius:10px;
+}
+
+.user_detail_status{
+	padding-left:10px;
+}
+
+.status {
+    display: inline-block; 
+    padding: 2px 20px;     
+    border: 1px;
+    justify-content:center;
+    border-radius: 10%;
+    background-color:#1EA13F24;
+    color: #137C2F;          
+    font-size: 14px;
+    font-weight:bold;
+}
+.status_dot {
+	padding-bottom:2px;
+    width: 5px;
+    height: 5px;
+    background-color: #137C2F;
+    border-radius: 50%;     
+    display: inline-block;
+}
+
+.filter {
+    display: inline-flex !important;       
+    align-items: center;       
+    gap: 8px;                  
+    padding: 6px 16px;          
+    border: 1px;  
+    border-radius: 10px;       
+    background-color: #E1E0FA !important;
+    color: #4540E1 !important;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.service_booking {
+	
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 5px;
+    padding-right: 10px;
+
+}
+
+.table th.table_head {
+    color: #8D8D8D;
+}
+
+
+
